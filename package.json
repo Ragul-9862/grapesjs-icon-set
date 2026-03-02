@@ -1,0 +1,26 @@
+{
+  "name": "grapesjs-icon-set",
+  "version": "1.0.1",
+  "description": "Custom SVG icon set plugin for GrapesJS",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "keywords": [
+    "grapesjs",
+    "icons",
+    "svg",
+    "plugin"
+  ],
+  "author": "Ragul",
+  "license": "MIT",
+  "peerDependencies": {
+    "grapesjs": "^0.21.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "rollup -c"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "rollup": "^4.59.0"
+  }
+}
